@@ -1,0 +1,4 @@
+.env
+historial.json
+__pycache__/
+*.pyc
